@@ -24,6 +24,7 @@ import { homedir } from 'node:os'
 import { join } from 'node:path'
 import { createInterface } from 'node:readline'
 import { fileURLToPath } from 'node:url'
+import { buildTenantMemoryEnv } from './tenant-context.js'
 
 export const name = 'dsh-butler-memory'
 
@@ -151,7 +152,7 @@ class StdioBridge {
     this._failAll('bridge restarting')
     const child = spawn(this.command, ['--transport', 'stdio'], {
       stdio: ['pipe', 'pipe', 'pipe'],
-      env: process.env,
+      env: buildTenantMemoryEnv(process.env),
     })
     this.child = child
     child.stderr.on('data', (chunk) => {

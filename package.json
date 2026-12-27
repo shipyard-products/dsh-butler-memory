@@ -36,17 +36,21 @@
   "dependencies": {
     "react": "^18.2.0"
   },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.1.0-rc.6 <0.5.0-0"
+  },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-client-runtime": "^0.1.0-rc.6",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.1.0-rc.6",
-    "@deepseek-ai/dsh-client-ui-conversation": "^0.1.0-rc.6"
+    "@deepseek-ai/cordis": "^4.0.1 || ~4.3.0",
+    "@deepseek-ai/dsh-client-runtime": "^0.1.0-rc.6 || >=0.4.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-slots": "^0.1.0-rc.6 || >=0.4.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-conversation": "^0.1.0-rc.6 || >=0.4.0-alpha.1 <0.5.0-0"
   },
   "devDependencies": {
     "esbuild": "^0.25.0"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AndyYang12345/dsh-butler-memory.git"
+    "url": "git+https://github.com/shipyard-products/dsh-butler-memory.git"
   }
 }
